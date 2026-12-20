@@ -1,0 +1,935 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÉLVARA — Where Elegance Becomes Eternal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e2b057ef951e2f6b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#392349',
+        'on-primary': '#FFFFFF',
+        'deep-plum': '#281833',
+        'on-deep-plum': '#FFFFFF',
+        'royal-plum': '#392349',
+        'on-royal-plum': '#FFFFFF',
+        'lavender': '#DCCCED',
+        'on-lavender': '#281833',
+        'soft-lavender': '#EAE1F2',
+        'on-soft-lavender': '#281833',
+        'champagne-gold': '#C8A66B',
+        'on-champagne-gold': '#281833',
+        'silver': '#C8C5D0',
+        'on-silver': '#281833',
+        'pearl-white': '#FFFFFF',
+        'on-pearl-white': '#403448',
+        'surface': '#F7F3FA',
+        'on-surface': '#403448',
+        'surface-container-low': '#FFFFFF',
+        'surface-container': '#EAE1F2',
+        'surface-container-high': '#DCCCED',
+        'body-text': '#403448',
+        'outline': '#876D98',
+        'outline-variant': '#DCCCED',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-md': '96px',
+        'section-lg': '128px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['34px', { lineHeight: '40px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-sm': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['12px', { lineHeight: '16px', letterSpacing: '2.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '280ms',
+        'surface-enter': '750ms',
+        'editorial-reveal': '1000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'editorial-reveal': '80ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'editorial-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Delicate champagne-gold nav underline */
+    .nav-link-elvara {
+      position: relative;
+    }
+    .nav-link-elvara::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1px;
+      background-color: #C8A66B;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link-elvara:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* Subtle hero light reflection sweep */
+    @keyframes elvaraSheen {
+      0% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+      35% { opacity: 0.18; }
+      65% { opacity: 0.18; }
+      100% { transform: translateX(220%) skewX(-18deg); opacity: 0; }
+    }
+    .hero-light-reflection {
+      animation: elvaraSheen 9s ease-in-out infinite;
+    }
+
+    /* Subtle scroll indicator line */
+    @keyframes scrollLinePulse {
+      0%, 100% { transform: scaleY(0.4); opacity: 0.4; transform-origin: top; }
+      50% { transform: scaleY(1); opacity: 1; transform-origin: top; }
+    }
+    .scroll-hairline {
+      animation: scrollLinePulse 2.8s ease-in-out infinite;
+    }
+
+    /* 3D subtle card tilt container */
+    .tilt-frame {
+      transform-style: preserve-3d;
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="bg-surface text-body-text font-body antialiased selection:bg-lavender selection:text-deep-plum overflow-x-hidden">
+
+  <!-- =========================================================
+       04. WEBSITE NAVIGATION (Transparent over Hero -> Floating Pearl/Lavender)
+  ========================================================== -->
+  <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-surface-enter ease-surface-enter bg-transparent text-pearl-white border-b border-transparent">
+    <div class="max-w-[1440px] mx-auto px-12 h-24 flex items-center justify-between gap-8">
+      <!-- LEFT: Clearly identifiable ÉLVARA Logo Placeholder -->
+      <a href="#hero" aria-label="ÉLVARA Home" class="flex items-center gap-3 shrink-0 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+        <!-- LOGO PLACEHOLDER: Replace with transparent ÉLVARA primary wordmark (recommended 140x36px) -->
+        <div data-placeholder="elvara-primary-logo" class="flex items-center gap-2.5">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="text-champagne-gold transition-transform duration-state-change group-hover:rotate-45">
+            <path d="M16 2L18.8 13.2L30 16L18.8 18.8L16 30L13.2 18.8L2 16L13.2 13.2L16 2Z" stroke="currentColor" stroke-width="1.2"></path>
+            <circle cx="16" cy="16" r="2.2" fill="currentColor"></circle>
+          </svg>
+          <span class="font-display text-headline-sm tracking-widest uppercase" data-design-text-token="headline-sm">ÉLVARA</span>
+        </div>
+      </a>
+
+      <!-- CENTRE: Primary Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-10">
+        <a href="#hero" class="nav-link-elvara font-label text-label-lg uppercase whitespace-nowrap transition-colors duration-state-change hover:text-champagne-gold" data-design-text-token="label-lg">HOME</a>
+        <a href="#collections" class="nav-link-elvara font-label text-label-lg uppercase whitespace-nowrap transition-colors duration-state-change hover:text-champagne-gold" data-design-text-token="label-lg">COLLECTIONS</a>
+        <a href="#high-jewellery" class="nav-link-elvara font-label text-label-lg uppercase whitespace-nowrap transition-colors duration-state-change hover:text-champagne-gold" data-design-text-token="label-lg">HIGH JEWELLERY</a>
+        <a href="#our-story" class="nav-link-elvara font-label text-label-lg uppercase whitespace-nowrap transition-colors duration-state-change hover:text-champagne-gold" data-design-text-token="label-lg">OUR STORY</a>
+        <a href="#craftsmanship" class="nav-link-elvara font-label text-label-lg uppercase whitespace-nowrap transition-colors duration-state-change hover:text-champagne-gold" data-design-text-token="label-lg">CRAFTSMANSHIP</a>
+      </nav>
+
+      <!-- RIGHT: Utility Icons -->
+      <div class="flex items-center gap-3 shrink-0">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search creations" class="inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-state-change hover:bg-pearl-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </button>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Client account" class="inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-state-change hover:bg-pearl-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </button>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag" class="inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-state-change hover:bg-pearl-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         05. HERO SECTION — MOST IMPORTANT
+         Right-hand side: untouched 16:9 looping jewellery video
+         Left-hand side: editorial typography in negative space
+    ========================================================== -->
+    <section id="hero" class="relative min-h-screen w-full overflow-hidden bg-deep-plum flex items-center">
+      <!-- HERO VIDEO CONTAINER: Replace src with final looping MP4 (16:9, jewellery on right-hand side) -->
+      <div data-placeholder="hero-looping-video-container" class="absolute inset-0 w-full h-full pointer-events-none">
+        <video id="hero-video" class="w-full h-full object-cover object-center" autoplay muted loop playsinline preload="auto" poster="https://lh3.googleusercontent.com/aida/ALJJyrA_pQD9YIdQ6y3kP6y07glMj3n58B7rzNqk5rlYHui-NH-z5WXjjnwtEpaDrZble_-cdldrCwyqp6nfhtKgG2AS5HfQYs0nO7vpQzJK7JdbGPcZwLifFd4Bph-plbxxQ0BsYloABH6p6i2h0zVkbwgW4k0KxKfsfXBYkaP-YcLl-wSWZGQJrvLt5b3xQavpJJ5NWHfjsFLuiA4LDY_gKkqUJnGkEt4rFnFZrOnOs_D_oX7ae8aIdhClg8Y" data-stitch-original-poster="553bf63b26f39201===../../uploads/file_00000000618c82109aa483f6ad5ce617-e2c37d.png">
+          <source src="../../uploads/website-loop-video-cdbad0.mp4" type="video/mp4">
+        </video>
+        <!-- Left-only lavender-plum gradient scrim so right-side jewellery remains completely uncovered -->
+        <div class="absolute inset-0 bg-gradient-to-r from-deep-plum/95 via-deep-plum/80 to-transparent"></div>
+        <!-- Subtle ambient light reflection -->
+        <div class="hero-light-reflection absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-lavender/20 to-transparent pointer-events-none"></div>
+      </div>
+
+      <!-- LEFT SIDE: Editorial Text Composition (strictly kept to the left half) -->
+      <div class="relative z-10 max-w-[1440px] mx-auto w-full px-5 lg:px-12 pt-32 pb-24">
+        <div class="w-full lg:w-1/2 max-w-xl flex flex-col items-start gap-7">
+          <div class="hero-eyebrow flex items-center gap-3">
+            <span class="w-8 h-px bg-champagne-gold"></span>
+            <span class="font-label text-label-lg uppercase text-lavender" data-design-text-token="label-lg">THE ART OF FINE JEWELLERY</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="hero-headline font-display text-display-lg-mobile lg:text-display-lg text-pearl-white uppercase tracking-tight">
+            <span class="block">BEYOND</span>
+            <span class="block italic font-normal text-lavender">THE ORDINARY.</span>
+          </h1>
+
+          <p class="hero-subcopy font-body text-body-lg text-pearl-white max-w-md text-pretty" data-design-text-token="body-lg">
+            Where timeless artistry meets a new expression of elegance.
+          </p>
+
+          <!-- Brand Identity Lockup -->
+          <div class="hero-brand flex flex-col gap-1 border-l border-champagne-gold pl-4">
+            <span class="font-display text-title-lg tracking-widest text-pearl-white uppercase" data-design-text-token="title-lg">ÉLVARA</span>
+            <span class="font-label text-label-sm uppercase text-pearl-white" data-design-text-token="label-sm">WHERE ELEGANCE BECOMES ETERNAL.</span>
+          </div>
+
+          <!-- CTAs -->
+          <div class="hero-ctas flex flex-wrap items-center gap-4 pt-2">
+            <a href="#collections" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-cta inline-flex items-center justify-center px-8 py-4 bg-pearl-white text-deep-plum border border-pearl-white rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-lavender focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">EXPLORE COLLECTION</span>
+            </a>
+
+            <a href="#our-story" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="magnetic-cta inline-flex items-center justify-center px-8 py-4 bg-deep-plum text-pearl-white border border-champagne-gold rounded-sm uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-royal-plum focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">DISCOVER OUR STORY</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Delicate Animated Scroll Indicator -->
+      <div class="absolute bottom-8 left-12 z-10 flex items-center gap-4">
+        <div class="w-px h-12 bg-lavender/30 relative overflow-hidden">
+          <div class="scroll-hairline w-full h-full bg-champagne-gold"></div>
+        </div>
+        <span class="font-label text-label-sm uppercase text-lavender" data-design-text-token="label-sm">SCROLL TO DISCOVER</span>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06. BRAND INTRODUCTION SECTION
+    ========================================================== -->
+    <section id="our-story" class="bg-pearl-white py-section-lg border-b border-soft-lavender">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-8 reveal-section">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-px bg-champagne-gold"></span>
+            <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">THE WORLD OF ÉLVARA</span>
+          </div>
+
+          <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum text-balance" data-design-text-token="display-md">
+            NOT JUST JEWELLERY.<br>
+            <em class="italic font-normal text-royal-plum">AN EXPRESSION OF ETERNITY.</em>
+          </h2>
+
+          <p class="font-body text-body-lg text-body-text max-w-prose text-pretty" data-design-text-token="body-lg">
+            Every creation begins with an appreciation for beauty, precision and individuality. At ÉLVARA, we celebrate the art of fine jewellery through timeless forms and contemporary imagination.
+          </p>
+
+          <div class="pt-2 flex items-center gap-6">
+            <span class="w-16 h-px bg-champagne-gold"></span>
+            <span class="font-label text-label-md uppercase text-royal-plum" data-design-text-token="label-md">Haute Joaillerie Maison</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 reveal-image">
+          <!-- COLLECTION / INTRO IMAGE PLACEHOLDER: intro_sculpture.jpg -->
+          <div class="relative p-4 border border-lavender bg-surface">
+            <div class="aspect-[3/4] overflow-hidden bg-soft-lavender">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJHKlME0ZQ58WBtAsVYpyJomZ5NX2hstRSSOMTXyPbnEN6xycTge6kEpXKXSKQw10APfk_eFOvUSgeiLShpo3KemgFKAwZKHk2d1n_kOwwsm5nDSRgN5uOqNkyVxcde4C18JupULHqOnBjKgNQ1kCsknddrQ23J9IsU3K0Buk6BQ9HkhF9h6LNypcpdOCIypkUSI51gW8PRiwDIRpVGsmQ0rirYZXUNqzO7efgGVQrqn5Ns4D3Ne9wSRU" alt="Sculptural platinum diamond ring resting on pearl-white and pale lavender silk" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal hover:scale-105" data-stitch-original-src="18af090df9db06e4===../../images/intro_sculpture.jpg">
+            </div>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-body-text" data-design-text-token="label-sm">Maison Archive</span>
+              <span class="font-label text-label-sm uppercase text-royal-plum" data-design-text-token="label-sm">Edition I</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         07. SIGNATURE COLLECTIONS (4 Distinct Asymmetric Compositions)
+    ========================================================== -->
+    <section id="collections" class="bg-surface py-section-lg">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-16 border-b border-lavender reveal-section">
+          <div class="flex flex-col gap-4">
+            <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">Curated Expressions</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum" data-design-text-token="display-md">THE SIGNATURE COLLECTIONS</h2>
+          </div>
+          <p class="font-body text-body-lg text-body-text max-w-sm text-pretty" data-design-text-token="body-lg">
+            Discover the beauty of carefully curated expressions.
+          </p>
+        </div>
+
+        <!-- Asymmetric Editorial Layout: Each of the 4 categories has a distinct composition -->
+        <div class="pt-20 flex flex-col gap-28">
+
+          <!-- 01 — THE RING EDIT (Left dominant tall frame + right suspended editorial note) -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-section">
+            <div class="lg:col-span-7 overflow-hidden bg-soft-lavender group">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGBzA3V-h1XS940x76cJYfjkakAnhcbkS9ftP6Jd9vL_bQ4vv2auvGq9YJ4WHISWVBkh2v4ihSHd0maIWr_1du8PYCvq1hu_ALblGO_L78lp99zpt6quB0jhUKntkHQRPoFpiOe7qJ_ZcFngHTakC4H2VSDKAzPcRA6UNanwbV245BjuuH40TzfJXl8LceldIEi3_lUsS1bennF9bePQGqMhoJWU_94Sp6QyK6mLGHoWkir0GUkiWU-P2q" alt="01 — The Ring Edit: Luxury diamond solitaire and statement rings" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="424a3b7a29b362ec===../../images/collection_rings.jpg">
+              </div>
+            </div>
+            <div class="lg:col-span-5 lg:pl-8 flex flex-col gap-6">
+              <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">01 — Collection</span>
+              <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-plum" data-design-text-token="headline-lg">THE RING EDIT</h3>
+              <p class="font-body text-body-lg text-body-text max-w-md text-pretty" data-design-text-token="body-lg">
+                Luxury diamond rings and exceptional statement rings.
+              </p>
+              <div class="w-12 h-px bg-champagne-gold"></div>
+              <a href="#high-jewellery" class="inline-flex items-center gap-3 font-label text-label-lg uppercase text-royal-plum hover:text-deep-plum transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">View Ring Creations</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02 — NECKLACE STORIES (Right-aligned architectural block with framed pearl-white card) -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end reveal-section">
+            <div class="lg:col-span-5 lg:order-1 order-2 bg-pearl-white border border-lavender p-10 flex flex-col gap-6">
+              <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">02 — Collection</span>
+              <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-plum" data-design-text-token="headline-lg">NECKLACE STORIES</h3>
+              <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+                Elegant necklaces, pendants and refined statement pieces.
+              </p>
+              <a href="#high-jewellery" class="inline-flex items-center gap-3 font-label text-label-lg uppercase text-royal-plum hover:text-deep-plum transition-colors duration-state-change pt-2">
+                <span data-design-text-token="label-lg">Explore Necklaces</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+            <div class="lg:col-span-6 lg:col-start-7 lg:order-2 order-1 overflow-hidden bg-soft-lavender group">
+              <div class="aspect-[3/4] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCE5-nt8SmNFKwnZCjEBENQFd-_gH0LtkiZ9jLmfl7r1Dba_CCCJWJoyeilZuxkgPUnuD1Kkl-rDFWEVkJefdWdNyrrTzL7oM4yMYVYt-MXYO09X93ngOPJZnkDcGyEKysCrDCm2t78Jm9UZxa2DPJ7BPGWO1vkAGOKrOQ0yphc9fZHJlHzXAL6z-xFtMkSKQdS50MnKjgGjojYhHviezV_oloWSsTA-j5gmQFkfdwZXtUIg7cpCHUSIF-0DUJBpg" alt="02 — Necklace Stories: Diamond rivière and pendant necklaces" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="eb6dd44a9635f36c===../../images/collection_necklaces.jpg">
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 — THE EARRING COLLECTION (Centered split with vertical champagne-gold accent) -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-section">
+            <div class="lg:col-span-5 lg:col-start-2 overflow-hidden bg-soft-lavender group border border-lavender p-3 bg-pearl-white">
+              <div class="aspect-[3/4] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCxxtwGIzr_Ll26DHliumQYG4yaiWoctOQCMz9auvlP3-XmRHTpN-AEnTjF2YCcC2xA0G_uu-rqXmODP0pT5Shfshux2xz6pXJx4gxgCqBSLhAkmJYMzH2BXhpbf2-lYR9z9eh2vCl7j53Ra7LR26PcW4EZm1c8GetXNEV6y6i2lOb2rvSqaTFMACvL5vPTtsh4VzAg0wVnJm1rHxcyhPT2Bo9yoRpMlQgytgB1F_m64-UORCfHWN9R425FWhdb" alt="03 — The Earring Collection: Cascading diamond drop earrings" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="1b124f6fa1553c94===../../images/collection_earrings.jpg">
+              </div>
+            </div>
+            <div class="lg:col-span-5 lg:col-start-8 flex flex-col gap-6 border-l border-champagne-gold pl-8">
+              <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">03 — Collection</span>
+              <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-plum" data-design-text-token="headline-lg">THE EARRING COLLECTION</h3>
+              <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+                Timeless earrings with contemporary elegance.
+              </p>
+              <a href="#high-jewellery" class="inline-flex items-center gap-3 font-label text-label-lg uppercase text-royal-plum hover:text-deep-plum transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Discover Earrings</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04 — BRACELET & BANGLES (Wide cinematic landscape composition) -->
+          <article class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-soft-lavender p-6 lg:p-10 border border-lavender reveal-section">
+            <div class="lg:col-span-8 overflow-hidden group">
+              <div class="aspect-[16/10] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlEupRNuF8tJ2FwjEyBPPIgpNRpQ8M8aIH6NNIKLJYBDEFN1s9VGcUrGH5pKxN8LfuLXVwo4aswWLK50pcS5FTo-KG33t1-nsk8AtxK3zH_gSAeB6qnEXFAyNl7YRMZsmWAkNr95ZcOuiRptYk1pzjd1kEU2_jMLc-yfqx6psz5rwZfyFRbyC-lKx5UVwnO5tQPCmDVjWdBl9rCqhfV0LGSr3ycLnMgfOslFcc6LQvsf97Nsd8x50Sr3de55Q3oQ" alt="04 — Bracelet &amp; Bangles: Diamond tennis bracelets and platinum bangles" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="f1b547878d334bad===../../images/collection_bracelets.jpg">
+              </div>
+            </div>
+            <div class="lg:col-span-4 flex flex-col gap-6">
+              <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">04 — Collection</span>
+              <h3 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-deep-plum" data-design-text-token="headline-lg">BRACELET &amp; BANGLES</h3>
+              <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+                Beautifully crafted bracelets and sophisticated wristwear.
+              </p>
+              <div class="w-12 h-px bg-champagne-gold"></div>
+              <a href="#high-jewellery" class="inline-flex items-center gap-3 font-label text-label-lg uppercase text-deep-plum hover:text-royal-plum transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Wristwear</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         08. FEATURED HIGH JEWELLERY
+    ========================================================== -->
+    <section id="high-jewellery" class="bg-pearl-white py-section-lg border-t border-lavender">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-12">
+        <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-4 mb-20 reveal-section">
+          <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">Haute Joaillerie</span>
+          <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum" data-design-text-token="display-md">EXCEPTIONAL BY DESIGN.</h2>
+          <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+            A celebration of brilliance, artistry and individuality.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-stretch">
+          <!-- Product 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-frame group bg-surface border border-lavender rounded-none p-8 flex flex-col justify-between transition-colors duration-state-change hover:border-champagne-gold">
+            <div class="aspect-square w-full bg-pearl-white overflow-hidden mb-8">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgAcxT5clJIVOkmxFvcphan28b5HSVI4yQ8EoKlgPEFiXIe02oMCS39y3swK8M9wULsZXp-hkMyYfSdi8u-Qut3Vml0m1mrEbXskz_VlGeCH6cbox07P0am7z7Oo4iQ-e_mA2KsEtNz3VdyqaF0LtfUjj36yWNVYWUxpoVKOJ7MNvOCLDPi5eOV8dPoPpZsKB-l9qzej_di9COvh2JMGzv9SjiuSFwuYHp43RTl4QDDwn1O1ToxACQDaiP" alt="The Celestia Diamond Ring" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="843c4d3a7a60aa68===../../images/product_celestia.jpg">
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-4 border-b border-lavender pb-3">
+                <h3 class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">The Celestia Diamond Ring</h3>
+                <span class="font-body text-title-md text-royal-plum tabular-nums shrink-0" data-design-text-token="title-md">€18,400</span>
+              </div>
+              <p class="font-body text-body-md text-body-text text-pretty" data-design-text-token="body-md">
+                Hand-forged platinum solitaire crowned with a 2.40ct oval-cut diamond and architectural pavé gallery.
+              </p>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-frame group bg-surface border border-lavender rounded-none p-8 flex flex-col justify-between transition-colors duration-state-change hover:border-champagne-gold">
+            <div class="aspect-square w-full bg-pearl-white overflow-hidden mb-8">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2mRjXtiuGMPSBYc7iuiNdpz0Ouiw_I01z9am_XtkKr2NVyQR8SVro3EblSefgiUhFLHE-F7o1hcSwiFvE2erD9ipytziYbQGciUDxR6MfM8cPrGUZ7INvQOvtC7-U2ORLeFCivAQidpDitKGFyIAMYkFph8C71Wcw9lj5ejSaiY4bpG82GMJ6GbTXSVwWHCi4ny20UQyucX6KVqkTxn4oUyeSx2uzsQzLkMo90LUjxLuF77g1PusfGQ" alt="The Aurora Pendant" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="4490d0accb49c33a===../../images/product_aurora.jpg">
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-baseline justify-between gap-4 border-b border-lavender pb-3">
+                <h3 class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">The Aurora Pendant</h3>
+                <span class="font-body text-title-md text-royal-plum tabular-nums shrink-0" data-design-text-token="title-md">€12,900</span>
+              </div>
+              <p class="font-body text-body-md text-body-text text-pretty" data-design-text-token="body-md">
+                A luminous pear-cut diamond suspended from a whisper-thin platinum chain, capturing lavender-hour light.
+              </p>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-frame group bg-surface border border-lavender rounded-none p-8 flex flex-col justify-between transition-colors duration-state-change hover:border-champagne-gold">
+            <div class="aspect-square w-full bg-pearl-white overflow-hidden mb-8">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUWLapK8q7S2iWIjgD2XgOz9F1fC8AHl60E9u5DKAimfcsTYwc1D83t_tCy_dNXDh8QqxK6_lruAMKAAFcUl1L_v-OrnNlHShEJZo7wWHVCn2sX9DsKRUREBJxt9iYfvdwK6Lf1i1Da6D07KP7odF5M8mpwjMfPs3H0_uylzDjGHhL55Zkl0oFAAlMpSkvqWzqzfl-FT0YQssLCJh1u18j8kTcUmK0UgiiG8K9IZFIe3uR4QRVtqui" alt="The Étoile Drop Earrings" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="bd7e1a6de3f16d19===../../images/product_etoile.jpg">
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-baseline justify-between gap-4 border-b border-lavender pb-3">
+                <h3 class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">The Étoile Drop Earrings</h3>
+                <span class="font-body text-title-md text-royal-plum tabular-nums shrink-0" data-design-text-token="title-md">€15,600</span>
+              </div>
+              <p class="font-body text-body-md text-body-text text-pretty" data-design-text-token="body-md">
+                Symmetrical star-cut diamond clusters articulated in 18k white gold for fluid, celestial movement.
+              </p>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-frame group bg-surface border border-lavender rounded-none p-8 flex flex-col justify-between transition-colors duration-state-change hover:border-champagne-gold">
+            <div class="aspect-square w-full bg-pearl-white overflow-hidden mb-8">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHO4z92ZTd7AVpakOGFSYcfGc2SBVjkzoWc4Giaff2WT57il_mJwh2fOUK_3PnuHhTRORPul5KtVRl2jVwItZNylEvmkqp_dJGZPhdtkFtIcpMwEEkYYMBeW_xbgICFmIeIffVw-aaxMq2gFmmcH1e5Dx_RZZ61wMmmpvbO3QiIRj_bUt-tTjF7KCGPDsx3ekbVkZ5KT2nhMlJYQgkawgEti5r1ppslrDXwcxkAfvXfFcPyKco-uSyrEY" alt="The Solenne Tennis Bracelet" class="w-full h-full object-cover transition-transform duration-editorial-reveal ease-editorial-reveal group-hover:scale-105" data-stitch-original-src="9267a66894da087e===../../images/product_solenne.jpg">
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-baseline justify-between gap-4 border-b border-lavender pb-3">
+                <h3 class="font-headline text-headline-sm text-deep-plum" data-design-text-token="headline-sm">The Solenne Tennis Bracelet</h3>
+                <span class="font-body text-title-md text-royal-plum tabular-nums shrink-0" data-design-text-token="title-md">€24,200</span>
+              </div>
+              <p class="font-body text-body-md text-body-text text-pretty" data-design-text-token="body-md">
+                Forty-eight calibrated emerald-cut diamonds set in seamless articulated platinum links.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         09. CINEMATIC SCROLL STORYTELLING (GSAP ScrollTrigger Sequence)
+    ========================================================== -->
+    <section id="scroll-story" class="relative bg-pearl-white py-section-lg transition-colors duration-editorial-reveal">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-8">
+            <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">Cinematic Study</span>
+            <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum" data-design-text-token="display-md">BEAUTY IN EVERY DETAIL.</h2>
+
+            <div class="flex flex-col gap-6 border-l border-lavender pl-6">
+              <div class="story-step flex flex-col gap-1">
+                <span class="font-label text-label-md uppercase text-royal-plum" data-design-text-token="label-md">01 — Light &amp; Refraction</span>
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">Each facet is angled to awaken silver and champagne-gold brilliance under soft twilight.</p>
+              </div>
+              <div class="story-step flex flex-col gap-1">
+                <span class="font-label text-label-md uppercase text-royal-plum" data-design-text-token="label-md">02 — Sculpted Silhouette</span>
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">Fluid platinum architecture engineered to rest effortlessly against the collarbone.</p>
+              </div>
+              <div class="story-step flex flex-col gap-1">
+                <span class="font-label text-label-md uppercase text-royal-plum" data-design-text-token="label-md">03 — Eternal Poise</span>
+                <p class="font-body text-body-md text-body-text" data-design-text-token="body-md">A finished high-jewellery creation conceived to transcend seasons and generations.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="relative overflow-hidden border border-lavender bg-soft-lavender p-4">
+              <div class="aspect-video w-full overflow-hidden relative">
+                <img id="story-reveal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDvrp0RqYKESHK8ZgoJpIvagjoCvoE6kpM0cUk8_LGiDWzr2qUIeZvRvXP9O1xEfdwJPOulz54eOGQsXx980e_tjtQOItCzKa6CNmi2lHnmV4wdgtp_DwZ6kYFtyVZdmXiqkiIGPazWeEEAc0oBFzeO-PTMhhiH7iypJ9DJ1uKlGDJoSa0r8lBTK7kOOEvyaz3vTS-v9QTC4F08NaXMr4YB5uutUIKfAO6TJ4NRGPH8dWXpX-vUnPvEsFNi47anww" alt="High-jewellery diamond collar necklace emerging from lavender mist and pearl light" class="w-full h-full object-cover" data-stitch-original-src="0cebd10682d25065===../../images/story_diamond_reveal.jpg">
+                <div class="hero-light-reflection absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-pearl-white/25 to-transparent pointer-events-none"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. CRAFTSMANSHIP SECTION
+    ========================================================== -->
+    <section id="craftsmanship" class="bg-soft-lavender py-section-lg border-t border-lavender">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+          <div class="lg:col-span-6 overflow-hidden border border-lavender bg-pearl-white p-4 reveal-image">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCObvpgAtcGAkNKqnp3wsA-5M3ru2X3VQxeUibM5GhTUdWy2jXYYhXOFkd29bZkDEHjN0CY14gDyhHRD-JM6LCtDsFl_SXnwWzbYf_QC3x0eQJuvTEj_GY76EdWkFIu5inFP4GRH9zHrRFSjpnPy4KFHVZbS9cN1cCLLJdtPKXmktQ90s6gHuvG-2L3cuDaXnsCpLTwlsDNHer2pEluKQULmEn2YHjLBntb7Sp1qsjydauARNQ" alt="Master jeweller setting a faceted diamond into platinum with champagne-gold tweezers" class="w-full h-full object-cover transition-transform duration-editorial-reveal hover:scale-105" data-stitch-original-src="8765276b1e4c5066===../../images/craft_macro.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-10 reveal-section">
+            <div class="flex flex-col gap-4">
+              <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">The Atelier</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum" data-design-text-token="display-md">THE ART OF PERFECTION.</h2>
+              <p class="font-headline text-headline-sm italic text-royal-plum" data-design-text-token="headline-sm">Crafted with intention. Designed to endure.</p>
+            </div>
+
+            <div class="flex flex-col gap-8">
+              <div class="border-t border-champagne-gold pt-5 flex flex-col gap-2">
+                <h3 class="font-label text-label-lg uppercase text-deep-plum" data-design-text-token="label-lg">PRECISION</h3>
+                <p class="font-body text-body-lg text-body-text" data-design-text-token="body-lg">Every detail matters.</p>
+              </div>
+              <div class="border-t border-champagne-gold pt-5 flex flex-col gap-2">
+                <h3 class="font-label text-label-lg uppercase text-deep-plum" data-design-text-token="label-lg">ARTISTRY</h3>
+                <p class="font-body text-body-lg text-body-text" data-design-text-token="body-lg">Beauty shaped with imagination.</p>
+              </div>
+              <div class="border-t border-champagne-gold pt-5 flex flex-col gap-2">
+                <h3 class="font-label text-label-lg uppercase text-deep-plum" data-design-text-token="label-lg">TIMELESSNESS</h3>
+                <p class="font-body text-body-lg text-body-text" data-design-text-token="body-lg">Creations beyond passing trends.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         11. FULL-SCREEN EDITORIAL CAMPAIGN
+    ========================================================== -->
+    <section class="relative w-full min-h-[760px] bg-deep-plum overflow-hidden flex items-center">
+      <div class="absolute inset-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB56i3lEpXs7_h2dhh2b3H04bbRdOTyNytgfTHPKleouoI2wphXVWQKplHrZB7l21jd5bi7K4ikFsvCIPUPh0cfkZ2nkTW3A_1HwR1rlJ7ZB8bxqfy-tsF_HKXCSKvUCsJTAFeVxGaJc-g5fZ1qTy8-Ijbz7USiv4wkbKPUMAhwRkjeIBdpzc5_JeY2t5WE8u-DgQDSPYdPH6R5Aoh9MPX14xpVEeguWsKfhK6WjYmWEpNeP-nP0UX7PQo2pl0" alt="ÉLVARA High-Fashion Jewellery Campaign in deep plum and royal lavender lighting" class="w-full h-full object-cover object-center opacity-80" data-stitch-original-src="e20eee9a8221fa5a===../../images/campaign_editorial.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-deep-plum/90 via-royal-plum/55 to-deep-plum/30"></div>
+      </div>
+
+      <div class="relative z-10 max-w-[1440px] mx-auto w-full px-5 lg:px-12 py-section-lg">
+        <div class="max-w-2xl flex flex-col gap-6 reveal-section">
+          <div class="flex items-center gap-3">
+            <span class="w-8 h-px bg-champagne-gold"></span>
+            <span class="font-label text-label-lg uppercase text-lavender" data-design-text-token="label-lg">Autumn / Eternal Campaign</span>
+          </div>
+          <h2 class="font-display text-display-lg-mobile lg:text-display-lg text-pearl-white" data-design-text-token="display-lg">
+            AN EXPRESSION <em class="italic font-normal text-lavender">OF YOU.</em>
+          </h2>
+          <p class="font-body text-body-lg text-soft-lavender max-w-lg text-pretty" data-design-text-token="body-lg">
+            Some things are more than beautiful. They become part of your story.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         12. BRAND PHILOSOPHY
+    ========================================================== -->
+    <section class="bg-surface py-section-lg border-b border-lavender">
+      <div class="max-w-3xl mx-auto px-5 lg:px-12 text-center flex flex-col items-center gap-8 reveal-section">
+        <!-- EV MONOGRAM PLACEHOLDER: Replace with final intertwined EV monogram SVG -->
+        <div data-placeholder="ev-monogram-placeholder" class="w-20 h-20 flex items-center justify-center border border-champagne-gold rounded-full bg-pearl-white">
+          <svg width="44" height="44" viewBox="0 0 48 48" fill="none" aria-label="EV Monogram">
+            <circle cx="24" cy="24" r="20" stroke="#C8A66B" stroke-width="1"></circle>
+            <path d="M16 16H24M16 24H22M16 32H24M16 16V32" stroke="#392349" stroke-width="1.5"></path>
+            <path d="M23 16L29 32L35 16" stroke="#392349" stroke-width="1.5"></path>
+            <path d="M24 6L25.5 9.5L29 11L25.5 12.5L24 16L22.5 12.5L19 11L22.5 9.5L24 6Z" fill="#C8A66B"></path>
+          </svg>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span class="font-display text-headline-lg-mobile lg:text-headline-lg tracking-widest text-deep-plum uppercase" data-design-text-token="headline-lg">ÉLVARA</span>
+          <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">WHERE ELEGANCE BECOMES ETERNAL.</span>
+        </div>
+
+        <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+          Our philosophy is rooted in the belief that true elegance is never temporary. It lives in thoughtful details, meaningful creations and the beauty of individuality.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         13. CONTACT & EXCLUSIVE ENQUIRIES
+    ========================================================== -->
+    <section id="contact" class="bg-pearl-white py-section-lg border-b border-lavender">
+      <div class="max-w-[1440px] mx-auto px-5 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+
+          <!-- LEFT SIDE: Private Consultation Details & Decorative Jewellery Photography -->
+          <div class="lg:col-span-5 flex flex-col gap-10">
+            <div class="flex flex-col gap-4">
+              <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">Private Salon &amp; Enquiries</span>
+              <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum" data-design-text-token="display-md">LET&#39;S CREATE SOMETHING TIMELESS.</h2>
+              <p class="font-body text-body-lg text-body-text text-pretty" data-design-text-token="body-lg">
+                Every meaningful creation begins with a conversation. Connect with ÉLVARA for collection enquiries, personalised assistance and exclusive jewellery consultations.
+              </p>
+            </div>
+
+            <!-- Editable Salon Contact Placeholders -->
+            <div class="grid grid-cols-1 gap-5 border-t border-lavender pt-8">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-royal-plum" data-design-text-token="label-sm">Email Enquiry</span>
+                <span data-placeholder="email-enquiry" class="font-body text-body-md text-deep-plum" data-design-text-token="body-md">[concierge@elvara-maison.placeholder]</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-royal-plum" data-design-text-token="label-sm">Phone Consultation</span>
+                <span data-placeholder="phone-consultation" class="font-body text-body-md text-deep-plum" data-design-text-token="body-md">[+00 000 000 0000 — Private Salon Line]</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase text-royal-plum" data-design-text-token="label-sm">Maison Showroom</span>
+                <span data-placeholder="showroom-location" class="font-body text-body-md text-deep-plum" data-design-text-token="body-md">[Flagship Salon Address Placeholder]</span>
+              </div>
+              <div class="flex items-center gap-8 pt-2">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-royal-plum" data-design-text-token="label-sm">Instagram</span>
+                  <span data-placeholder="social-instagram" class="font-body text-body-sm text-deep-plum" data-design-text-token="body-sm">[@elvara.maison]</span>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-royal-plum" data-design-text-token="label-sm">Pinterest</span>
+                  <span data-placeholder="social-pinterest" class="font-body text-body-sm text-deep-plum" data-design-text-token="body-sm">[@elvara.maison]</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Decorative Jewellery Photography -->
+            <div class="border border-lavender bg-surface p-3">
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlV1v17qQYfniggcwtwlaUzoyeWbbaIzeGqwdViXi4-IAbiYnY1NrAdqOPjJPlScSXTuHTXuYSAaA_NH0lxgQzN354ZhBIfHkEwam8TSnvz6VwlCIdAzu-Os6TWoPTzRhABpMqfmlOysEo337cuVKrR_55eZXv_6Vm1KaU9BlMh97c9f6o0ve96toBjXnlAEJ5De72y2CHpMbtDMJJBmRbVdINSNqGBV4MBbriUOohbLNVIzPIEv0" alt="ÉLVARA velvet ring box with diamond solitaire on pale lavender marble" class="w-full h-full object-cover" data-stitch-original-src="12d16a23246597d1===../../images/contact_salon.jpg">
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT SIDE: Exclusive Enquiry Form -->
+          <div class="lg:col-span-7 bg-surface border border-lavender p-6 lg:p-12">
+            <form id="enquiry-form" class="flex flex-col gap-6" novalidate>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Full Name -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                  <span class="font-label text-label-md uppercase text-deep-plum" data-design-text-token="label-md">Full Name</span>
+                  <input type="text" name="fullName" required placeholder="Your full name" class="w-full px-4 py-3.5 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum placeholder:text-body-text focus:border-champagne-gold focus:ring-0 transition-colors duration-state-change">
+                </label>
+
+                <!-- Email Address -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                  <span class="font-label text-label-md uppercase text-deep-plum" data-design-text-token="label-md">Email Address</span>
+                  <input type="email" name="email" required placeholder="your@email.com" class="w-full px-4 py-3.5 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum placeholder:text-body-text focus:border-champagne-gold focus:ring-0 transition-colors duration-state-change">
+                </label>
+              </div>
+
+              <!-- Phone Number -->
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md uppercase text-deep-plum" data-design-text-token="label-md">Phone Number</span>
+                <input type="tel" name="phone" placeholder="+00 000 000 0000" class="w-full px-4 py-3.5 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum placeholder:text-body-text focus:border-champagne-gold focus:ring-0 transition-colors duration-state-change">
+              </label>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Enquiry Type -->
+                <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-2">
+                  <span class="font-label text-label-md uppercase text-deep-plum" data-design-text-token="label-md">Enquiry Type</span>
+                  <select name="enquiryType" class="w-full px-4 py-3.5 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum focus:border-champagne-gold focus:ring-0 transition-colors duration-state-change">
+                    <option value="General Enquiry">General Enquiry</option>
+                    <option value="Collection Enquiry">Collection Enquiry</option>
+                    <option value="Custom Jewellery">Custom Jewellery</option>
+                    <option value="Personal Consultation">Personal Consultation</option>
+                    <option value="Product Information">Product Information</option>
+                  </select>
+                </label>
+
+                <!-- Interested Collection -->
+                <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-2">
+                  <span class="font-label text-label-md uppercase text-deep-plum" data-design-text-token="label-md">Interested Collection</span>
+                  <select name="collection" class="w-full px-4 py-3.5 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum focus:border-champagne-gold focus:ring-0 transition-colors duration-state-change">
+                    <option value="Rings">Rings</option>
+                    <option value="Necklaces">Necklaces</option>
+                    <option value="Earrings">Earrings</option>
+                    <option value="Bracelets">Bracelets</option>
+                    <option value="High Jewellery">High Jewellery</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </label>
+              </div>
+
+              <!-- Your Message -->
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md uppercase text-deep-plum" data-design-text-token="label-md">Your Message</span>
+                <textarea name="message" rows="5" placeholder="Share your occasion, preferred creation, or consultation request..." class="w-full px-4 py-3.5 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum placeholder:text-body-text focus:border-champagne-gold focus:ring-0 transition-colors duration-state-change"></textarea>
+              </label>
+
+              <div class="pt-2">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full md:w-auto inline-flex items-center justify-center gap-3 px-10 py-4 bg-royal-plum text-on-royal-plum border border-champagne-gold rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-deep-plum focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne-gold">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">SEND AN ENQUIRY</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Confirmation State (shown visually on submit) -->
+            <div id="enquiry-confirmation" hidden class="py-12 px-6 text-center flex flex-col items-center gap-6">
+              <span class="material-symbols-outlined text-[36px] text-royal-plum" aria-hidden="true">verified</span>
+              <h3 class="font-headline text-headline-md text-deep-plum" data-design-text-token="headline-md">Your Private Enquiry Is Received.</h3>
+              <p class="font-body text-body-lg text-body-text max-w-md text-pretty" data-design-text-token="body-lg">
+                An ÉLVARA salon ambassador will respond with personalised guidance shortly.
+              </p>
+              <button id="enquiry-reset" type="button" class="font-label text-label-lg uppercase text-royal-plum border-b border-champagne-gold pb-1 hover:text-deep-plum">
+                <span data-design-text-token="label-lg">Send Another Note</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         14. NEWSLETTER SECTION
+    ========================================================== -->
+    <section class="bg-soft-lavender py-section-md">
+      <div class="max-w-3xl mx-auto px-5 lg:px-12 text-center flex flex-col items-center gap-6 reveal-section">
+        <span class="font-label text-label-lg uppercase text-royal-plum" data-design-text-token="label-lg">Private Correspondence</span>
+        <h2 class="font-display text-display-md-mobile lg:text-display-md text-deep-plum" data-design-text-token="display-md">A NOTE FROM ÉLVARA.</h2>
+        <p class="font-body text-body-lg text-body-text max-w-xl text-pretty" data-design-text-token="body-lg">
+          Discover new collections, inspirations and stories from our world of fine jewellery.
+        </p>
+
+        <form id="newsletter-form" class="w-full max-w-lg flex flex-col sm:flex-row gap-3 pt-4" novalidate>
+          <input type="email" required aria-label="Email address for ÉLVARA newsletter" placeholder="Enter your email address" class="flex-1 px-5 py-4 bg-pearl-white border border-lavender rounded-sm font-body text-body-md text-deep-plum placeholder:text-body-text focus:border-champagne-gold focus:ring-0">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center px-7 py-4 bg-royal-plum text-on-royal-plum border border-royal-plum rounded-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-deep-plum whitespace-nowrap">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">JOIN THE WORLD OF ÉLVARA</span>
+          </button>
+        </form>
+        <p id="newsletter-confirm" hidden class="font-body text-body-md text-royal-plum" data-design-text-token="body-md">
+          Welcome to the world of ÉLVARA. Your invitation is confirmed.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       15. PREMIUM FOOTER
+  ========================================================== -->
+  <footer class="bg-deep-plum text-on-deep-plum pt-24 pb-12 overflow-hidden">
+    <div class="max-w-[1440px] mx-auto px-5 lg:px-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-royal-plum">
+        <div class="md:col-span-5 flex flex-col gap-4">
+          <!-- FOOTER LOGO PLACEHOLDER -->
+          <div data-placeholder="elvara-footer-logo" class="flex items-center gap-3">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="text-champagne-gold">
+              <path d="M16 2L18.8 13.2L30 16L18.8 18.8L16 30L13.2 18.8L2 16L13.2 13.2L16 2Z" stroke="currentColor" stroke-width="1.2"></path>
+            </svg>
+            <span class="font-display text-headline-md tracking-widest text-pearl-white uppercase" data-design-text-token="headline-md">ÉLVARA</span>
+          </div>
+          <p class="font-label text-label-md uppercase text-lavender" data-design-text-token="label-md">WHERE ELEGANCE BECOMES ETERNAL.</p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-4">
+          <span class="font-label text-label-md uppercase text-lavender" data-design-text-token="label-md">EXPLORE</span>
+          <ul class="flex flex-col gap-3 font-body text-body-md text-soft-lavender">
+            <li><a href="#hero" class="hover:text-champagne-gold transition-colors duration-state-change">Home</a></li>
+            <li><a href="#collections" class="hover:text-champagne-gold transition-colors duration-state-change">Collections</a></li>
+            <li><a href="#high-jewellery" class="hover:text-champagne-gold transition-colors duration-state-change">High Jewellery</a></li>
+            <li><a href="#our-story" class="hover:text-champagne-gold transition-colors duration-state-change">Our Story</a></li>
+            <li><a href="#craftsmanship" class="hover:text-champagne-gold transition-colors duration-state-change">Craftsmanship</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-4">
+          <span class="font-label text-label-md uppercase text-lavender" data-design-text-token="label-md">ASSISTANCE</span>
+          <ul class="flex flex-col gap-3 font-body text-body-md text-soft-lavender">
+            <li><a href="#contact" class="hover:text-champagne-gold transition-colors duration-state-change">Contact Us</a></li>
+            <li><a href="#contact" class="hover:text-champagne-gold transition-colors duration-state-change">Collection Enquiries</a></li>
+            <li><a href="#contact" class="hover:text-champagne-gold transition-colors duration-state-change">Personal Consultation</a></li>
+            <li><a href="#contact" class="hover:text-champagne-gold transition-colors duration-state-change">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-4">
+          <span class="font-label text-label-md uppercase text-lavender" data-design-text-token="label-md">FOLLOW ÉLVARA</span>
+          <ul class="flex flex-col gap-3 font-body text-body-md text-soft-lavender">
+            <li><a href="#contact" data-placeholder="footer-instagram" class="hover:text-champagne-gold transition-colors duration-state-change">Instagram</a></li>
+            <li><a href="#contact" data-placeholder="footer-pinterest" class="hover:text-champagne-gold transition-colors duration-state-change">Pinterest</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Oversized Brand Wordmark -->
+      <div class="py-12 border-b border-royal-plum text-center select-none">
+        <span class="font-display text-display-lg-mobile lg:text-display-lg tracking-widest text-lavender uppercase block" data-design-text-token="display-lg">ÉLVARA</span>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-label text-label-sm uppercase text-lavender" data-design-text-token="label-sm">© 2026 ÉLVARA. ALL RIGHTS RESERVED.</p>
+        <span class="font-label text-label-sm uppercase text-lavender" data-design-text-token="label-sm">Haute Joaillerie Maison</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Navbar scroll transition (Transparent/Subtle Scrim -> Soft Pearl/Lavender)
+      const navbar = document.getElementById('main-navbar');
+      const updateNavbar = () => {
+        if (window.scrollY > 60) {
+          navbar.classList.remove('bg-deep-plum/80', 'text-pearl-white', 'border-transparent');
+          navbar.classList.add('bg-pearl-white', 'text-deep-plum', 'border-lavender', 'shadow-sm');
+        } else {
+          navbar.classList.add('bg-deep-plum/80', 'text-pearl-white', 'border-transparent');
+          navbar.classList.remove('bg-pearl-white', 'text-deep-plum', 'border-lavender', 'shadow-sm');
+        }
+      };
+      window.addEventListener('scroll', updateNavbar, { passive: true });
+      updateNavbar();
+
+      // 2. Interactive Enquiry Form Confirmation
+      const enquiryForm = document.getElementById('enquiry-form');
+      const enquiryConfirmation = document.getElementById('enquiry-confirmation');
+      const enquiryReset = document.getElementById('enquiry-reset');
+      if (enquiryForm && enquiryConfirmation) {
+        enquiryForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          enquiryForm.hidden = true;
+          enquiryConfirmation.hidden = false;
+        });
+        enquiryReset?.addEventListener('click', () => {
+          enquiryForm.reset();
+          enquiryConfirmation.hidden = true;
+          enquiryForm.hidden = false;
+        });
+      }
+
+      // 3. Newsletter visual interaction
+      const newsletterForm = document.getElementById('newsletter-form');
+      const newsletterConfirm = document.getElementById('newsletter-confirm');
+      if (newsletterForm && newsletterConfirm) {
+        newsletterForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          newsletterConfirm.hidden = false;
+        });
+      }
+
+      // 4. GSAP + ScrollTrigger Motion Choreography (subtle y-motion, never trapping opacity at 0)
+      if (typeof gsap !== 'undefined') {
+        if (typeof ScrollTrigger !== 'undefined') {
+          gsap.registerPlugin(ScrollTrigger);
+        }
+
+        const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+        tl.from('.hero-eyebrow', { y: 12, duration: 0.6 })
+          .from('.hero-headline span', { y: 18, duration: 0.8, stagger: 0.12 }, '-=0.4')
+          .from('.hero-subcopy', { y: 12, duration: 0.7 }, '-=0.5')
+          .from('.hero-brand', { y: 10, duration: 0.6 }, '-=0.5')
+          .from('.hero-ctas', { y: 10, duration: 0.6 }, '-=0.4');
+
+        if (typeof ScrollTrigger !== 'undefined') {
+          gsap.utils.toArray('.reveal-section').forEach((el) => {
+            gsap.from(el, {
+              y: 18,
+              duration: 0.8,
+              ease: 'power2.out',
+              scrollTrigger: {
+                trigger: el,
+                start: 'top 88%',
+                once: true
+              }
+            });
+          });
+
+          const scrollStory = document.getElementById('scroll-story');
+          if (scrollStory) {
+            gsap.to(scrollStory, {
+              backgroundColor: '#DCCCED',
+              scrollTrigger: {
+                trigger: scrollStory,
+                start: 'top 60%',
+                end: 'bottom 40%',
+                scrub: true
+              }
+            });
+          }
+        }
+      }
+    });
+  </script>
+
+
+</body></html>

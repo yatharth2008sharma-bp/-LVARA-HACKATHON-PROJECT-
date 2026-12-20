@@ -1,0 +1,6 @@
+{
+  "name": "ÉLVARA",
+  "description": "Where elegance becomes eternal — haute joaillerie flagship showcase featuring signature collections, high jewellery creations, craftsmanship stories, and private salon enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,458 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #392349;
+  --color-on-primary: #FFFFFF;
+  --color-deep-plum: #281833;
+  --color-on-deep-plum: #FFFFFF;
+  --color-royal-plum: #392349;
+  --color-on-royal-plum: #FFFFFF;
+  --color-lavender: #DCCCED;
+  --color-on-lavender: #281833;
+  --color-soft-lavender: #EAE1F2;
+  --color-on-soft-lavender: #281833;
+  --color-champagne-gold: #C8A66B;
+  --color-on-champagne-gold: #281833;
+  --color-silver: #C8C5D0;
+  --color-on-silver: #281833;
+  --color-pearl-white: #FFFFFF;
+  --color-on-pearl-white: #403448;
+  --color-surface: #F7F3FA;
+  --color-on-surface: #403448;
+  --color-surface-container-low: #FFFFFF;
+  --color-surface-container: #EAE1F2;
+  --color-surface-container-high: #DCCCED;
+  --color-body-text: #403448;
+  --color-outline: #876D98;
+  --color-outline-variant: #DCCCED;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-success: #2E6F40;
+  --color-on-success: #FFFFFF;
+  --color-warning: #8A5A00;
+  --color-on-warning: #FFFFFF;
+
+  --spacing-section-sm: 4rem;
+  --spacing-section-md: 6rem;
+  --spacing-section-lg: 8rem;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-label: "Manrope", system-ui, -apple-system, sans-serif;
+
+  --ease-state-change: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-surface-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-editorial-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Type tokens matching the ÉLVARA design system */
+@utility text-display-lg {
+  font-size: 72px;
+  line-height: 76px;
+  letter-spacing: -1.2px;
+  font-weight: 400;
+}
+@utility text-display-lg-mobile {
+  font-size: 38px;
+  line-height: 42px;
+  letter-spacing: -0.5px;
+  font-weight: 400;
+}
+@utility text-display-md {
+  font-size: 56px;
+  line-height: 62px;
+  letter-spacing: -0.8px;
+  font-weight: 400;
+}
+@utility text-display-md-mobile {
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.4px;
+  font-weight: 400;
+}
+@utility text-headline-lg {
+  font-size: 44px;
+  line-height: 50px;
+  letter-spacing: -0.5px;
+  font-weight: 400;
+}
+@utility text-headline-lg-mobile {
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -0.25px;
+  font-weight: 400;
+}
+@utility text-headline-md {
+  font-size: 34px;
+  line-height: 40px;
+  letter-spacing: -0.2px;
+  font-weight: 500;
+}
+@utility text-headline-sm {
+  font-size: 26px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  font-weight: 500;
+}
+@utility text-title-lg {
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0.1px;
+  font-weight: 500;
+}
+@utility text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.15px;
+  font-weight: 500;
+}
+@utility text-body-lg {
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0.15px;
+  font-weight: 400;
+}
+@utility text-body-md {
+  font-size: 14px;
+  line-height: 22px;
+  letter-spacing: 0.2px;
+  font-weight: 400;
+}
+@utility text-body-sm {
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0.25px;
+  font-weight: 400;
+}
+@utility text-label-lg {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 2.2px;
+  font-weight: 600;
+}
+@utility text-label-md {
+  font-size: 12px;
+  line-height: 14px;
+  letter-spacing: 1.8px;
+  font-weight: 500;
+}
+@utility text-label-sm {
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 1.6px;
+  font-weight: 500;
+}
+
+/* Delicate champagne-gold nav underline */
+.nav-link-elvara {
+  position: relative;
+}
+.nav-link-elvara::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background-color: #C8A66B;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link-elvara:hover::after,
+.nav-link-elvara:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Subtle hero light reflection sweep */
+@keyframes elvaraSheen {
+  0% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+  35% { opacity: 0.18; }
+  65% { opacity: 0.18; }
+  100% { transform: translateX(220%) skewX(-18deg); opacity: 0; }
+}
+.hero-light-reflection {
+  animation: elvaraSheen 9s ease-in-out infinite;
+}
+
+/* Gentle atmospheric hero drift */
+@keyframes elvaraHeroBreath {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+.hero-ambient-motion {
+  animation: elvaraHeroBreath 24s ease-in-out infinite;
+}
+
+/* Refined left-side deep-plum scrim preserving bright original jewellery on the right across ALL viewports */
+.hero-left-scrim {
+  background: linear-gradient(
+    to right,
+    rgba(24, 14, 33, 0.86) 0%,
+    rgba(40, 24, 51, 0.62) 28%,
+    rgba(40, 24, 51, 0.24) 46%,
+    rgba(40, 24, 51, 0) 64%
+  );
+}
+
+/* Soft top scrim solely for transparent navbar legibility over video silk */
+.hero-top-scrim {
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 10, 28, 0.56) 0%,
+    rgba(20, 10, 28, 0.16) 60%,
+    rgba(20, 10, 28, 0) 100%
+  );
+}
+
+/* Seamless deep-plum backdrop matching the video frame edge */
+.hero-canvas-bg {
+  background-color: #160c1f;
+}
+
+/* Refined subtle champagne-gold glow on CTA hover */
+.hero-cta-glow:hover {
+  box-shadow: 0 0 22px rgba(200, 166, 107, 0.36);
+}
+
+/* Subtle champagne-gold line draw for hero eyebrow */
+@keyframes elvaraGoldLine {
+  0% { transform: scaleX(0); opacity: 0.4; }
+  100% { transform: scaleX(1); opacity: 1; }
+}
+.hero-gold-line {
+  transform-origin: left;
+  animation: elvaraGoldLine 900ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+/* Restrained staggered hero entrance sequence */
+@keyframes elvaraHeroTracking {
+  0% { opacity: 0; letter-spacing: 0.28em; }
+  100% { opacity: 1; }
+}
+@keyframes elvaraHeroRise {
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes elvaraHeroFade {
+  0% { opacity: 0; transform: translateY(8px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.hero-seq-eyebrow {
+  animation: elvaraHeroTracking 850ms cubic-bezier(0.16, 1, 0.3, 1) 120ms both;
+}
+.hero-seq-line1 {
+  animation: elvaraHeroRise 800ms cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+}
+.hero-seq-line2 {
+  animation: elvaraHeroRise 860ms cubic-bezier(0.16, 1, 0.3, 1) 400ms both;
+}
+.hero-seq-copy {
+  animation: elvaraHeroFade 720ms cubic-bezier(0.16, 1, 0.3, 1) 540ms both;
+}
+.hero-seq-brand {
+  animation: elvaraHeroFade 720ms cubic-bezier(0.16, 1, 0.3, 1) 660ms both;
+}
+.hero-seq-tagline {
+  animation: elvaraHeroFade 720ms cubic-bezier(0.16, 1, 0.3, 1) 760ms both;
+}
+.hero-seq-ctas {
+  animation: elvaraHeroFade 760ms cubic-bezier(0.16, 1, 0.3, 1) 880ms both;
+}
+.hero-seq-scroll {
+  animation: elvaraHeroFade 800ms cubic-bezier(0.16, 1, 0.3, 1) 1020ms both;
+}
+
+/* Subtle scroll indicator line */
+@keyframes scrollLinePulse {
+  0%, 100% { transform: scaleY(0.4); opacity: 0.4; transform-origin: top; }
+  50% { transform: scaleY(1); opacity: 1; transform-origin: top; }
+}
+.scroll-hairline {
+  animation: scrollLinePulse 2.8s ease-in-out infinite;
+}
+
+/* Subtle editorial section reveal */
+.elvara-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 850ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.elvara-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Drawer and modal entrance */
+@keyframes elvaraFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes elvaraSlideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes elvaraSlideInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: elvaraFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-slide-right {
+  animation: elvaraSlideInRight 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.animate-modal-up {
+  animation: elvaraSlideInUp 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Subtle 3D tilt frame */
+.tilt-frame {
+  transition: border-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 380ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 380ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tilt-frame:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 44px -24px rgba(40, 24, 51, 0.22);
+}
+
+/* Full-screen intro video reveal choreography */
+@keyframes elvaraIntroOverlayExit {
+  0% {
+    opacity: 1;
+  }
+  26% {
+    opacity: 0.94;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes elvaraIntroVideoDissolve {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  25% {
+    opacity: 0.96;
+    transform: scale(1.015);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.075);
+  }
+}
+
+@keyframes elvaraIntroGoldenBloom {
+  0% {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  30% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.24);
+  }
+}
+
+@keyframes elvaraIntroGoldHorizon {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  26% {
+    opacity: 0.85;
+    transform: scaleX(0.65);
+  }
+  58% {
+    opacity: 0.55;
+    transform: scaleX(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scaleX(1.08);
+  }
+}
+
+.intro-overlay-exit {
+  animation: elvaraIntroOverlayExit 1350ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.intro-video-dissolve {
+  animation: elvaraIntroVideoDissolve 1250ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: opacity, transform;
+}
+
+.intro-golden-bloom {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(245, 224, 180, 0.55) 0%,
+    rgba(200, 166, 107, 0.28) 26%,
+    rgba(220, 204, 237, 0.14) 52%,
+    rgba(9, 4, 13, 0) 76%
+  );
+  animation: elvaraIntroGoldenBloom 1200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: opacity, transform;
+}
+
+.intro-gold-horizon {
+  background: linear-gradient(
+    to right,
+    rgba(200, 166, 107, 0) 0%,
+    rgba(200, 166, 107, 0.75) 25%,
+    rgba(255, 240, 206, 0.95) 50%,
+    rgba(200, 166, 107, 0.75) 75%,
+    rgba(200, 166, 107, 0) 100%
+  );
+  box-shadow: 0 0 18px rgba(200, 166, 107, 0.55);
+  animation: elvaraIntroGoldHorizon 1050ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-light-reflection,
+  .hero-ambient-motion,
+  .hero-gold-line,
+  .hero-seq-eyebrow,
+  .hero-seq-line1,
+  .hero-seq-line2,
+  .hero-seq-copy,
+  .hero-seq-brand,
+  .hero-seq-tagline,
+  .hero-seq-ctas,
+  .hero-seq-scroll,
+  .scroll-hairline {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .elvara-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .intro-overlay-exit {
+    animation: elvaraIntroOverlayExit 500ms ease-out forwards;
+  }
+  .intro-video-dissolve {
+    animation: elvaraFadeIn 500ms ease-out reverse forwards;
+  }
+  .intro-golden-bloom,
+  .intro-gold-horizon {
+    animation: none;
+    opacity: 0;
+  }
+}
